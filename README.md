@@ -8,7 +8,7 @@ A command-line tool for symmetric encryption using XOR operations. Supports mult
 
 ## Installation
 
-**As a CLI tool (not recommended why are you using this???):**
+**As a CLI tool (not recommended why are you using this idiotic tool???):**
 ```bash
 pipx install git+https://github.com/DevTheCoder-py/XorKey/
 ```
